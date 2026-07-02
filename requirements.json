@@ -1,0 +1,54 @@
+{
+  "project_name": "منصة إدارة أعمال تقنية مع تتبع زبون وخدمات دعم فني",
+  "project_type": "crm",
+  "color_palette": "emerald-600 and teal-500",
+  "modules": [
+    "زبون",
+    "خدمات",
+    "فنيون",
+    "طلبات_خدمة"
+  ],
+  "pages": [
+    "index",
+    "login",
+    "register",
+    "list_زبون",
+    "list_خدمات",
+    "list_فنيون",
+    "list_طلبات_خدمة",
+    "create_زبون",
+    "create_خدمات",
+    "create_فنيون",
+    "create_طلبات_خدمة",
+    "edit_زبون",
+    "edit_خدمات",
+    "edit_فنيون",
+    "edit_طلبات_خدمة"
+  ],
+  "permissions": {
+    "guest": [
+      "login",
+      "register"
+    ],
+    "user": [
+      "list_زبون",
+      "list_خدمات",
+      "list_فنيون",
+      "list_طلبات_خدمة"
+    ],
+    "admin": [
+      "list_زبون",
+      "list_خدمات",
+      "list_فنيون",
+      "list_طلبات_خدمة",
+      "create_زبون",
+      "create_خدمات",
+      "create_فنيون",
+      "create_طلبات_خدمة",
+      "edit_زبون",
+      "edit_خدمات",
+      "edit_فنيون",
+      "edit_طلبات_خدمة"
+    ]
+  }
+}
